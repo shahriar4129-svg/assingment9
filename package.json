@@ -1,0 +1,15 @@
+{
+  "name": "assingment9",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js server assignment",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
